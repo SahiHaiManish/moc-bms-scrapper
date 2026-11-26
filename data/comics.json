@@ -50,6 +50,13 @@
       "reel": null
     },
     {
+      "id": "aishwarya-taukari",
+      "name": "Aishwarya Taukari",
+      "aliases": [],
+      "photo": "/mics/comics/aishwarya-taukari.jpg?v=2026-11-22T06%3A04%3A05.518Z",
+      "reel": "https://www.instagram.com/reel/DZBlqOlph2F/"
+    },
+    {
       "id": "ajay-rathore",
       "name": "Ajay Rathore",
       "aliases": [
@@ -159,6 +166,18 @@
       "reel": "https://www.instagram.com/reel/DUlBiexk4fg/"
     },
     {
+      "name": "Chiranjeev",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DKSmiOcB9iH/"
+    },
+    {
+      "name": "ChiranJeev CJ",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DKSmiOcB9iH/"
+    },
+    {
       "id": "dakshit-mathur",
       "name": "Dakshit Mathur",
       "aliases": [
@@ -189,6 +208,12 @@
       "aliases": [],
       "photo": null,
       "reel": "https://www.instagram.com/reel/DdYdxgPpbXJ/"
+    },
+    {
+      "name": "Ganesh Jagtap",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/Db3ANhrIZ7K/"
     },
     {
       "id": "gaurav-madaan",
@@ -227,6 +252,12 @@
       "reel": "https://www.instagram.com/reel/DZFbhqzhmxq/"
     },
     {
+      "name": "Jatin Bhatia",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DVbIZi1ktNu/"
+    },
+    {
       "name": "Joshua",
       "aliases": [],
       "photo": null,
@@ -242,6 +273,12 @@
       ],
       "photo": "/mics/comics/joteen-patro.jpg?v=2026-10-17T09%3A26%3A38.226Z",
       "reel": "https://www.instagram.com/reel/Dac6cSpxsIq/"
+    },
+    {
+      "name": "Karan Veer Khurana",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DXqo4OCBbV4/"
     },
     {
       "name": "kartik chandra sahoo",
@@ -289,6 +326,13 @@
       "aliases": [],
       "photo": "/mics/comics/krishna-subramanian.jpg?v=2026-10-24T22%3A53%3A45.635Z",
       "reel": "https://www.instagram.com/reel/DaAbtDetTip/"
+    },
+    {
+      "id": "manas-pattanaik",
+      "name": "Manas Pattanaik",
+      "aliases": [],
+      "photo": "/mics/comics/manas-pattanaik.jpg?v=2026-11-22T06%3A11%3A51.359Z",
+      "reel": "https://www.instagram.com/reel/DX_yzK7pf2s/"
     },
     {
       "id": "mangu-singh",
@@ -364,7 +408,7 @@
         "tanwar"
       ],
       "photo": "/mics/comics/nishant-tanwar.jpg?v=2026-10-17T09%3A12%3A57.224Z",
-      "reel": null
+      "reel": "https://www.instagram.com/reel/Df171mvx-q3/"
     },
     {
       "id": "nitin-tanwar",
@@ -373,7 +417,7 @@
         "nitin"
       ],
       "photo": "/mics/comics/nitin-tanwar.jpg?v=2026-10-25T07%3A46%3A14.202Z",
-      "reel": null
+      "reel": "https://www.instagram.com/reel/DScklpNiftZ/"
     },
     {
       "id": "oninthough",
@@ -389,11 +433,25 @@
       "reel": "https://www.instagram.com/reel/DewpVeRxR2-/"
     },
     {
+      "id": "pulkit-mani",
+      "name": "Pulkit Mani",
+      "aliases": [],
+      "photo": "/mics/comics/pulkit-mani.jpg?v=2026-11-20T21%3A22%3A37.739Z",
+      "reel": "https://www.instagram.com/reel/DU5ucngD40k/"
+    },
+    {
       "id": "raghav-batra",
       "name": "Raghav Batra",
       "aliases": [],
       "photo": "/mics/comics/raghav-batra.jpg?v=2026-10-26T21%3A50%3A49.828Z",
       "reel": null
+    },
+    {
+      "id": "rahul-robin",
+      "name": "Rahul Robin",
+      "aliases": [],
+      "photo": "/mics/comics/rahul-robin.jpg?v=2026-11-20T21%3A29%3A23.036Z",
+      "reel": "https://www.instagram.com/reel/CnGUpolojS3/"
     },
     {
       "name": "Rahul Singh",
@@ -442,6 +500,12 @@
       "aliases": [],
       "photo": null,
       "reel": "https://www.instagram.com/reel/C9zgA6iSIs-/"
+    },
+    {
+      "name": "Saifa lk",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DZuxjMrpnGa/"
     },
     {
       "id": "samarpan-bose",
@@ -538,6 +602,13 @@
       "aliases": [],
       "photo": null,
       "reel": "https://www.instagram.com/reel/DNNK0LYy5qf/"
+    },
+    {
+      "id": "sumit-naganath",
+      "name": "Sumit Naganath",
+      "aliases": [],
+      "photo": "/mics/comics/sumit-naganath.jpg?v=2026-11-20T21%3A30%3A49.809Z",
+      "reel": "https://www.instagram.com/reel/DQEtfKUEXHA/"
     },
     {
       "name": "Sushant Rawat",

@@ -62,40 +62,6 @@
   {
     "category": "Stand up Comedy",
     "language": [
-      "english",
-      "hindi"
-    ],
-    "regionCode": "BANG",
-    "eventId": "ET00312493",
-    "title": "Stand Up Comedy Live",
-    "description": "Comedy Shots presents Wild Comedy Nights Come on down with friends, family, enemies, random strangers, or by yourself for an absurd, edgy, and funny evening as these Bangalore regulars try to crack you up with their jokes. Add some food and beverages to the mix and the evening promises to be the one to remember. Come down and Support artists.",
-    "bookingUrl": "https://in.bookmyshow.com/events/stand-up-comedy-live/ET00312493",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-stand-up-comedy-live-0-2026-10-11-t-8-18-46.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-11-11T21:00:00+05:30",
-    "endDate": "2026-11-11T22:10:00+05:30",
-    "duration": "PT1H10M",
-    "price": 199,
-    "currency": "INR",
-    "performers": [
-      "Anand Rathnam",
-      "Somnath Padhy",
-      "Joteen Patro"
-    ],
-    "languages": [
-      "English",
-      "Hindi"
-    ],
-    "sessionId": "ET00312493@20261111T2100",
-    "date": "Wed 11 Nov",
-    "time": "9:00 PM",
-    "availability": "available",
-    "scrapedAt": "2026-11-11T11:42:31.795Z"
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [
       "hinglish",
       "hindi"
     ],
@@ -284,130 +250,6 @@
     "time": "7:00 PM",
     "availability": "available",
     "scrapedAt": "2026-10-18T19:31:53.350Z"
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
-    "eventId": "ET00427201",
-    "title": "Ministry of Comedy Presents! (Koramangala)",
-    "description": "Looking to unwind after a long day? This is your late-night comedy fix. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/arvind-sundar-live-koramangala/ET00427201",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ministry-of-comedy-presents-koramangala-0-2025-1-22-t-7-27-19.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-11-16T22:30:00+05:30",
-    "endDate": "2026-11-16T23:50:00+05:30",
-    "duration": "PT1H20M",
-    "price": 199,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00427201@20261116T2230",
-    "date": "Mon 16 Nov",
-    "time": "10:30 PM",
-    "availability": "available",
-    "scrapedAt": "2026-11-16T13:25:24.754Z"
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
-    "eventId": "ET00427201",
-    "title": "Ministry of Comedy Presents! (Koramangala)",
-    "description": "Looking to unwind after a long day? This is your late-night comedy fix. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/arvind-sundar-live-koramangala/ET00427201",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ministry-of-comedy-presents-koramangala-0-2025-1-22-t-7-27-19.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-11-17T22:30:00+05:30",
-    "endDate": "2026-11-17T23:50:00+05:30",
-    "duration": "PT1H20M",
-    "price": 199,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00427201@20261117T2230",
-    "date": "Tue 17 Nov",
-    "time": "10:30 PM",
-    "availability": "available",
-    "scrapedAt": "2026-11-16T13:25:24.754Z"
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
-    "eventId": "ET00427201",
-    "title": "Ministry of Comedy Presents! (Koramangala)",
-    "description": "Looking to unwind after a long day? This is your late-night comedy fix. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/arvind-sundar-live-koramangala/ET00427201",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ministry-of-comedy-presents-koramangala-0-2025-1-22-t-7-27-19.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-11-18T22:30:00+05:30",
-    "endDate": "2026-11-18T23:50:00+05:30",
-    "duration": "PT1H20M",
-    "price": 199,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00427201@20261118T2230",
-    "date": "Wed 18 Nov",
-    "time": "10:30 PM",
-    "availability": "available",
-    "scrapedAt": "2026-11-16T13:25:24.754Z"
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
-    "eventId": "ET00427201",
-    "title": "Ministry of Comedy Presents! (Koramangala)",
-    "description": "Looking to unwind after a long day? This is your late-night comedy fix. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/arvind-sundar-live-koramangala/ET00427201",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ministry-of-comedy-presents-koramangala-0-2025-1-22-t-7-27-19.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-11-19T22:30:00+05:30",
-    "endDate": "2026-11-19T23:50:00+05:30",
-    "duration": "PT1H20M",
-    "price": 199,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00427201@20261119T2230",
-    "date": "Thu 19 Nov",
-    "time": "10:30 PM",
-    "availability": "available",
-    "scrapedAt": "2026-11-16T13:25:24.754Z"
   },
   {
     "category": "Stand up Comedy",
@@ -813,6 +655,170 @@
     "time": "11:00 PM",
     "availability": "available",
     "scrapedAt": "2026-11-20T14:22:55.577Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [
+      "english",
+      "hindi"
+    ],
+    "regionCode": "BANG",
+    "eventId": "ET00312493",
+    "title": "Stand Up Comedy Live",
+    "description": "Comedy Shots presents Wild Comedy Nights Come on down with friends, family, enemies, random strangers, or by yourself for an absurd, edgy, and funny evening as these Bangalore regulars try to crack you up with their jokes. Add some food and beverages to the mix and the evening promises to be the one to remember. Come down and Support artists.",
+    "bookingUrl": "https://in.bookmyshow.com/events/stand-up-comedy-live/ET00312493",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-stand-up-comedy-live-0-2026-10-11-t-8-18-46.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-11-24T21:00:00+05:30",
+    "endDate": "2026-11-24T22:10:00+05:30",
+    "duration": "PT1H10M",
+    "price": 199,
+    "currency": "INR",
+    "performers": [
+      "Anand Rathnam",
+      "Somnath Padhy",
+      "Joteen Patro"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "sessionId": "ET00312493@20261124T2100",
+    "date": "Tue 24 Nov",
+    "time": "9:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-11-24T04:37:27.381Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [
+      "english",
+      "hindi"
+    ],
+    "regionCode": "BANG",
+    "eventId": "ET00312493",
+    "title": "Stand Up Comedy Live",
+    "description": "Comedy Shots presents Wild Comedy Nights Come on down with friends, family, enemies, random strangers, or by yourself for an absurd, edgy, and funny evening as these Bangalore regulars try to crack you up with their jokes. Add some food and beverages to the mix and the evening promises to be the one to remember. Come down and Support artists.",
+    "bookingUrl": "https://in.bookmyshow.com/events/stand-up-comedy-live/ET00312493",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-stand-up-comedy-live-0-2026-10-11-t-8-18-46.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-11-25T21:00:00+05:30",
+    "endDate": "2026-11-25T22:10:00+05:30",
+    "duration": "PT1H10M",
+    "price": 199,
+    "currency": "INR",
+    "performers": [
+      "Anand Rathnam",
+      "Somnath Padhy",
+      "Joteen Patro"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "sessionId": "ET00312493@20261125T2100",
+    "date": "Wed 25 Nov",
+    "time": "9:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-11-24T04:37:27.381Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00427201",
+    "title": "Ministry of Comedy Presents! (Koramangala)",
+    "description": "Book online tickets for Ministry of Comedy Presents! (Koramangala) in Bengaluru on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/arvind-sundar-live-koramangala/ET00427201",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ministry-of-comedy-presents-koramangala-0-2025-1-22-t-7-27-19.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-11-25T22:30:00+05:30",
+    "endDate": "2026-11-25T23:50:00+05:30",
+    "duration": "PT1H20M",
+    "price": 199,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Pronoy Chowdhury",
+      "Nisarg Avashia"
+    ],
+    "languages": [
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00427201@20261125T2230",
+    "date": "Wed 25 Nov",
+    "time": "10:30 PM",
+    "availability": "available",
+    "scrapedAt": "2026-11-24T04:36:54.858Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00316055",
+    "title": "Bangalore Comedy Nights (Live Stand-Up Comedy)",
+    "description": "Late Night Live Stand-Up Comedy at Starbucks Indiranagar (12th Main). Get ready for a laughter-filled late night with a curated lineup of some of the best stand-up comedians in the city. Enjoy sharp jokes, relatable humor, and a fun, intimate comedy experience—perfect to unwind your night.",
+    "bookingUrl": "https://in.bookmyshow.com/events/ignorance-is-key-stand-up-solo-by-anand-rathnam/ET00316055",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-bangalore-comedy-nights-live-stand-up-comedy-0-2026-7-3-t-4-49-45.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-11-26T21:00:00+05:30",
+    "endDate": "2026-11-26T22:15:00+05:30",
+    "duration": "PT1H15M",
+    "price": 199,
+    "currency": "INR",
+    "performers": [
+      "Abhinav Anand",
+      "Manish Jain (Comic)",
+      "Joteen Patro",
+      "Nisarg Avashia",
+      "Pronoy Roychowdhury"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00316055@20261126T2100",
+    "date": "Thu 26 Nov",
+    "time": "9:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-11-26T09:26:20.187Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00427201",
+    "title": "Ministry of Comedy Presents! (Koramangala)",
+    "description": "Book online tickets for Ministry of Comedy Presents! (Koramangala) in Bengaluru on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/arvind-sundar-live-koramangala/ET00427201",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ministry-of-comedy-presents-koramangala-0-2025-1-22-t-7-27-19.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-11-26T22:30:00+05:30",
+    "endDate": "2026-11-26T23:50:00+05:30",
+    "duration": "PT1H20M",
+    "price": 199,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Pronoy Chowdhury",
+      "Nisarg Avashia"
+    ],
+    "languages": [
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00427201@20261126T2230",
+    "date": "Thu 26 Nov",
+    "time": "10:30 PM",
+    "availability": "available",
+    "scrapedAt": "2026-11-24T04:36:54.858Z"
   },
   {
     "title": "DUMP HIM storytelling",
