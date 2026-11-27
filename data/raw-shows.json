@@ -985,7 +985,7 @@
     "date": "Sun 6 Dec",
     "time": "7:00 PM",
     "availability": "available",
-    "scrapedAt": "2026-11-27T07:57:15.424Z"
+    "scrapedAt": "2026-11-27T07:59:35.666Z"
   },
   {
     "category": "Stand up Comedy",
@@ -1013,7 +1013,7 @@
     "date": "Sun 6 Dec",
     "time": "9:00 PM",
     "availability": "available",
-    "scrapedAt": "2026-11-27T07:57:15.424Z"
+    "scrapedAt": "2026-11-27T07:59:35.666Z"
   },
   {
     "title": "Mohd Suhel Live",
@@ -1143,6 +1143,34 @@
     "time": "7:00 PM",
     "availability": "available",
     "scrapedAt": "2026-11-03T15:04:20.017Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ETU9C2J0K3",
+    "title": "Akhil Nair: Live (a stand-up comedy solo)",
+    "description": "Book online tickets for Akhil Nair: Live (a stand-up comedy solo) in Bengaluru on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/akhil-nair-live-a-stand-up-comedy-solo/etu9c2j0k3",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-akhil-nair-live-a-stand-up-comedy-solo-0-2026-11-25-t-16-31-20.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-13T21:00:00+05:30",
+    "endDate": "2026-12-13T22:10:00+05:30",
+    "duration": "PT1H10M",
+    "price": 399,
+    "currency": "INR",
+    "performers": [
+      "Akhil Nair"
+    ],
+    "languages": [
+      "Hinglish"
+    ],
+    "sessionId": "etu9c2j0k3@20261213T2100",
+    "date": "Sun 13 Dec",
+    "time": "9:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-11-27T07:59:51.337Z"
   },
   {
     "title": "AIR 1: Standup Comedy by Harshit Mahawar",
