@@ -1,3 +1,171 @@
 {
-  "lineups": []
+  "lineups": [
+    {
+      "slot": "20261126T2100",
+      "day": "Thursday",
+      "time": "09:00 PM",
+      "performers": [
+        "Devashish Mulye",
+        "Fazal Ahmad",
+        "Jatin Bhatia",
+        "Abhinav Anand",
+        "Nayab sadaf hashmi",
+        "Shivam Lakhanpal",
+        "Manish Jain"
+      ],
+      "photos": [],
+      "reels": [
+        {
+          "name": "Devashish Mulye",
+          "url": "https://www.instagram.com/reel/DAOV46rPWzU/"
+        },
+        {
+          "name": "Fazal Ahmad",
+          "url": "https://www.instagram.com/reel/DdYdxgPpbXJ/"
+        },
+        {
+          "name": "Jatin Bhatia",
+          "url": "https://www.instagram.com/reel/DVbIZi1ktNu/"
+        },
+        {
+          "name": "Abhinav Anand",
+          "url": "https://www.instagram.com/reel/DMIOYL7PxUv/"
+        },
+        {
+          "name": "Manish Jain",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        }
+      ],
+      "publishedAt": "2026-11-26T14:20:22.303Z"
+    },
+    {
+      "slot": "20261126T2230",
+      "day": "Thursday",
+      "time": "10:30 PM",
+      "performers": [
+        "RAJAT TANEJA",
+        "Priyank Sahgal",
+        "Karan Veer Khurana",
+        "Ganesh Jagtap",
+        "Umesh Kanojia",
+        "Manish Jain",
+        "Devashish Mulye"
+      ],
+      "photos": [],
+      "reels": [
+        {
+          "name": "Karan Veer Khurana",
+          "url": "https://www.instagram.com/reel/DXqo4OCBbV4/"
+        },
+        {
+          "name": "Ganesh Jagtap",
+          "url": "https://www.instagram.com/reel/Db3ANhrIZ7K/"
+        },
+        {
+          "name": "Manish Jain",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        },
+        {
+          "name": "Devashish Mulye",
+          "url": "https://www.instagram.com/reel/DAOV46rPWzU/"
+        }
+      ],
+      "publishedAt": "2026-11-26T13:51:49.174Z"
+    },
+    {
+      "slot": "20261127T2200",
+      "day": "Friday",
+      "time": "10:00 PM",
+      "performers": [
+        "Ruchi Kumari",
+        "Nisarg Avashia",
+        "Shivanshu",
+        "Abhinav Anand",
+        "Abhinav Pandey",
+        "Nitin",
+        "Abijit Ganguly",
+        "Manish Jain"
+      ],
+      "photos": [
+        {
+          "name": "Shivanshu",
+          "url": "/mics/comics/shivanshu-dwivedi.jpg?v=2026-11-27T07%3A35%3A28.014Z"
+        },
+        {
+          "name": "Abijit Ganguly",
+          "url": "/mics/comics/abijit-ganguly.jpg?v=2026-11-27T07%3A28%3A16.600Z"
+        }
+      ],
+      "reels": [
+        {
+          "name": "Ruchi Kumari",
+          "url": "https://www.instagram.com/reel/DecFFtPtiPO/"
+        },
+        {
+          "name": "Nisarg Avashia",
+          "url": "https://www.instagram.com/reel/DUqHtF7jKuD/"
+        },
+        {
+          "name": "Shivanshu",
+          "url": "https://www.instagram.com/reel/DGng1rcz7FF/"
+        },
+        {
+          "name": "Abhinav Anand",
+          "url": "https://www.instagram.com/reel/DMIOYL7PxUv/"
+        },
+        {
+          "name": "Nitin",
+          "url": "https://www.instagram.com/reel/DScklpNiftZ/"
+        },
+        {
+          "name": "Abijit Ganguly",
+          "url": "https://www.instagram.com/reel/C-Sp_6nN2j_/"
+        },
+        {
+          "name": "Manish Jain",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        }
+      ],
+      "publishedAt": "2026-11-27T07:36:50.105Z"
+    },
+    {
+      "slot": "20261127T2359",
+      "day": "Friday",
+      "time": "11:59 PM",
+      "performers": [
+        "Neha Bobde",
+        "Abhinav Pandey",
+        "ayush yetchina",
+        "Manish Jain",
+        "Minahaj Khan",
+        "Mitul Prajapati",
+        "Dakshit"
+      ],
+      "photos": [
+        {
+          "name": "Neha Bobde",
+          "url": "/mics/comics/neha-bobde.jpg?v=2026-10-23T11%3A51%3A03.819Z"
+        },
+        {
+          "name": "Dakshit",
+          "url": "/mics/comics/dakshit-mathur.jpg?v=2026-10-24T09%3A33%3A21.193Z"
+        }
+      ],
+      "reels": [
+        {
+          "name": "Neha Bobde",
+          "url": "https://www.instagram.com/reel/DOWHKeOk54n/"
+        },
+        {
+          "name": "Manish Jain",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        },
+        {
+          "name": "Dakshit",
+          "url": "https://www.instagram.com/reel/DeJ3LnpvjOw/"
+        }
+      ],
+      "publishedAt": "2026-11-27T07:39:38.525Z"
+    }
+  ]
 }
