@@ -541,7 +541,7 @@
     ]
   },
   {
-    "title": "DUMP HIM storytelling",
+    "title": "DUMP HIM - A MATCHBREAKING SHOW",
     "category": "Stand up Comedy",
     "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-dump-him-then-swipe-right-0-2026-6-30-t-11-48-1.jpg",
     "bookingUrl": "https://in.bookmyshow.com/events/dump-him-breakup-comedy/ET00487524",
@@ -549,6 +549,9 @@
     "regionCode": "BANG",
     "language": [
       "hindi"
+	],
+    "performers": [
+      "Rajat Taneja"
     ],
     "description": "Book online tickets for DUMP HIM storytelling in Mumbai on BookMyShow which is a comedy-shows event happening at Ministry Of Comedy: Koramangala",
     "startDate": "2026-11-28T18:00:00+05:30",
@@ -560,10 +563,10 @@
     "date": "Sat 28 Nov",
     "time": "6:00 PM",
     "availability": "available",
-    "scrapedAt": "2026-11-03T15:05:58.344Z"
+    "scrapedAt": "2026-11-03T15:05:58.344Z" 
   },
   {
-    "title": "SWIPE RIGHT matchmaking",
+    "title": "SWIPE RIGHT - A MATCHMAKING SHOW",
     "category": "Stand up Comedy",
     "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-swipe-right-matchmaking-0-2026-6-30-t-11-47-5.jpg",
     "bookingUrl": "https://in.bookmyshow.com/events/swipe-right-dating-comedy/ET00453622",
@@ -677,8 +680,8 @@
     "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-let-your-stories-meet-mine-nishant-tanwar-live-0-2026-5-8-t-14-5-16.jpg",
     "venue": "Ministry Of Comedy: Koramangala",
     "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-11-29T17:00:00+05:30",
-    "endDate": "2026-11-29T18:30:00+05:30",
+    "startDate": "2026-11-29T23:00:00+05:30",
+    "endDate": "2026-11-30T00:30:00+05:30",
     "duration": "PT1H30M",
     "price": 599,
     "currency": "INR",
@@ -760,38 +763,6 @@
     "time": "9:00 PM",
     "availability": "available",
     "scrapedAt": "2026-11-03T15:04:02.428Z"
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
-    "eventId": "ET00420407",
-    "title": "Very Late Night Comedy Show! (Koramangala)",
-    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-11-29T23:00:00+05:30",
-    "endDate": "2026-11-30T00:15:00+05:30",
-    "duration": "PT1H15M",
-    "price": 225,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia",
-      "Vaibhav Karn"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00420407@20261129T2300",
-    "date": "Sun 29 Nov",
-    "time": "11:00 PM",
-    "availability": "available",
-    "scrapedAt": "2026-11-27T07:41:25.183Z"
   },
   {
     "category": "Stand up Comedy",
