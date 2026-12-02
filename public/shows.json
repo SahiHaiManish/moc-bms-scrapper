@@ -716,7 +716,7 @@
     "startDate": "2026-12-04T22:00:00+05:30",
     "endDate": "2026-12-04T23:25:00+05:30",
     "duration": "PT1H25M",
-    "price": 199,
+    "price": 225,
     "currency": "INR",
     "performers": [
       "Manish Jain (Comic)",
@@ -872,7 +872,7 @@
     "startDate": "2026-12-05T22:00:00+05:30",
     "endDate": "2026-12-05T23:25:00+05:30",
     "duration": "PT1H25M",
-    "price": 199,
+    "price": 250,
     "currency": "INR",
     "performers": [
       "Manish Jain (Comic)",
@@ -1000,7 +1000,7 @@
     "startDate": "2026-12-06T23:00:00+05:30",
     "endDate": "2026-12-07T00:15:00+05:30",
     "duration": "PT1H15M",
-    "price": 250,
+    "price": 225,
     "currency": "INR",
     "performers": [
       "Manish Jain (Comic)",
