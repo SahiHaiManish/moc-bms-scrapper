@@ -1,6 +1,12 @@
 {
   "comics": [
     {
+      "name": "Aaditya",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DfCjWfSy6J6/"
+    },
+    {
       "id": "aamer-peeran",
       "name": "Aamer Peeran",
       "aliases": [],
@@ -284,9 +290,10 @@
       "reel": "https://www.instagram.com/reel/Dac6cSpxsIq/"
     },
     {
+      "id": "karan-veer-khurana",
       "name": "Karan Veer Khurana",
       "aliases": [],
-      "photo": null,
+      "photo": "/mics/comics/karan-veer-khurana.jpg?v=2026-11-28T10%3A23%3A12.892Z",
       "reel": "https://www.instagram.com/reel/DXqo4OCBbV4/"
     },
     {
@@ -374,6 +381,22 @@
       "reel": null
     },
     {
+      "id": "mayank-parakh",
+      "name": "Mayank Parakh",
+      "aliases": [],
+      "photo": "/mics/comics/mayank-parakh.jpg?v=2026-11-28T10%3A24%3A17.566Z",
+      "reel": "https://www.instagram.com/reel/DS41v-OCbAF/"
+    },
+    {
+      "id": "minahaj-khan",
+      "name": "Minahaj Khan",
+      "aliases": [
+        "minahaj"
+      ],
+      "photo": "/mics/comics/minahaj-khan.jpg?v=2026-11-27T08%3A05%3A19.673Z",
+      "reel": "https://www.instagram.com/reel/DVDZWXojWjA/"
+    },
+    {
       "id": "mohd-suhel",
       "name": "Mohd Suhel",
       "aliases": [
@@ -445,6 +468,12 @@
       "reel": null
     },
     {
+      "name": "Oscar",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/C-nruYIy39V/"
+    },
+    {
       "name": "Prithvi Raj",
       "aliases": [],
       "photo": null,
@@ -476,6 +505,15 @@
       "aliases": [],
       "photo": null,
       "reel": "https://www.instagram.com/reel/DWs7Hd6AD7i/"
+    },
+    {
+      "id": "rajat-taneja",
+      "name": "RAJAT TANEJA",
+      "aliases": [
+        "rajat taneja"
+      ],
+      "photo": "/mics/comics/rajat-taneja.jpg?v=2026-11-28T10%3A29%3A22.023Z",
+      "reel": "https://www.instagram.com/reel/DZechC3zhHf/"
     },
     {
       "id": "rajat-thakur",
@@ -578,7 +616,7 @@
       "name": "Shivam Lakhanpal",
       "aliases": [],
       "photo": "/mics/comics/shivam-lakhanpal.jpg?v=2026-10-26T21%3A53%3A17.147Z",
-      "reel": null
+      "reel": "https://www.instagram.com/reel/DQ_6ZOckuTI/"
     },
     {
       "id": "shivangi",
