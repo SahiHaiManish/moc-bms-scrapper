@@ -939,6 +939,64 @@
     "category": "Stand up Comedy",
     "language": [],
     "regionCode": "BANG",
+    "eventId": "ETBROQ5473",
+    "title": "Manjeet Sarkar's Warm Up!",
+    "description": "Book online tickets for Manjeet Sarkar's Warm Up! in Bengaluru on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/manjeet-sarkar-s-warm-up/etbroq5473",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-manjeet-sarkar-s-warm-up-0-2026-11-30-t-16-16-38.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-04T20:00:00+05:30",
+    "endDate": "2026-12-04T21:20:00+05:30",
+    "duration": "PT1H20M",
+    "price": 499,
+    "currency": "INR",
+    "performers": [
+      "Manjeet Sarkar"
+    ],
+    "languages": [
+      "English",
+      "Hinglish"
+    ],
+    "sessionId": "etbroq5473@20261204T2000",
+    "date": "Fri 4 Dec",
+    "time": "8:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-02T13:23:31.410Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ETBROQ5473",
+    "title": "Manjeet Sarkar's Warm Up!",
+    "description": "Book online tickets for Manjeet Sarkar's Warm Up! in Bengaluru on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/manjeet-sarkar-s-warm-up/etbroq5473",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-manjeet-sarkar-s-warm-up-0-2026-11-30-t-16-16-38.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-05T16:00:00+05:30",
+    "endDate": "2026-12-05T17:20:00+05:30",
+    "duration": "PT1H20M",
+    "price": 499,
+    "currency": "INR",
+    "performers": [
+      "Manjeet Sarkar"
+    ],
+    "languages": [
+      "English",
+      "Hinglish"
+    ],
+    "sessionId": "etbroq5473@20261205T1600",
+    "date": "Sat 5 Dec",
+    "time": "4:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-02T13:23:31.410Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
     "eventId": "ET00516975",
     "title": "Pomegranate: Stand up Comedy by Ashutosh Jamadagni",
     "description": "Book online tickets for Pomegranate: Stand up Comedy by Ashutosh Jamadagni in Bengaluru on BookMyShow which is a comedy-shows event",
@@ -1390,6 +1448,34 @@
     "scrapedAt": "2026-12-02T12:51:27.158Z"
   },
   {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00398271",
+    "title": "EXTRA ORDINARY - Standup Comedy Ft. MANOJ PRABAKAR",
+    "description": "Welcome to Extra-Ordinary by Manoj Prabakar. After having a successful solo run at the Edinburgh Fringe festival, arguably the first comic from Chennai to do this, Manoj is back with his India tour of this show. This is a comedy show about a man who’s ordinary in every way except for his ideas. One of India’s biggest comedy stars, but he’ll never sell as many tickets as his father—a bus conductor. A first-generation graduate, he hilariously stumbles through wokeness, post-colonial English, and life’s biggest debates. With clueless confidence, he takes on questions nobody asked—like or which language truly came first or the song Unstoppable by Sia is just Indian motivational wisdom. His thoughts are sometimes revolutionary, sometimes regressive. Come watch a man catch up to modernity, badly. You cannot miss this international act.",
+    "bookingUrl": "https://in.bookmyshow.com/events/go-watch-manoj-live-ft-manoj-prabakar/ET00398271",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-extra-ordinary-standup-comedy-ft-manoj-prabakar-0-2026-5-11-t-5-22-32.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-20T17:00:00+05:30",
+    "endDate": "2026-12-20T18:20:00+05:30",
+    "duration": "PT1H20M",
+    "price": 499,
+    "currency": "INR",
+    "performers": [
+      "Manoj Prabakar"
+    ],
+    "languages": [
+      "English"
+    ],
+    "sessionId": "ET00398271@20261220T1700",
+    "date": "Sun 20 Dec",
+    "time": "5:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-02T13:24:51.833Z"
+  },
+  {
     "title": "AIR 1: Standup Comedy by Harshit Mahawar",
     "category": "Stand up Comedy",
     "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-air-1-standup-comedy-by-harshit-mahawar-0-2026-7-8-t-9-26-32.jpg",
@@ -1420,5 +1506,34 @@
     "time": "6:00 PM",
     "availability": "available",
     "scrapedAt": "2026-11-03T15:04:55.271Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00494576",
+    "title": "Vinay Sharma Live",
+    "description": "Book online tickets for Vinay Sharma Live in Mumbai on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/vinay-sharma-live/ET00494576",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-vinay-sharma-live-0-2026-7-27-t-20-32-7.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-25T20:00:00+05:30",
+    "endDate": "2026-12-25T21:15:00+05:30",
+    "duration": "PT1H15M",
+    "price": 499,
+    "currency": "INR",
+    "performers": [
+      "Vinay Sharma (Comedian)"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "sessionId": "ET00494576@20261225T2000",
+    "date": "Fri 25 Dec",
+    "time": "8:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-02T13:25:10.347Z"
   }
 ]
