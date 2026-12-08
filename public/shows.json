@@ -567,42 +567,6 @@
   },
   {
     "category": "Stand up Comedy",
-    "language": [
-      "hinglish",
-      "hindi"
-    ],
-    "regionCode": "BANG",
-    "eventId": "ET00433099",
-    "title": "Ministry of Comedy Presents! (Koramangala)",
-    "description": "Book online tickets for Ministry of Comedy Presents! (Koramangala) in Bengaluru on BookMyShow which is a comedy-shows event",
-    "bookingUrl": "https://in.bookmyshow.com/events/pilot-gomma-an-aircrash-event-by-gommaboy/ET00433099",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ministry-of-comedy-presents-koramangala-0-2026-7-26-t-22-45-46.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-12-02T22:30:00+05:30",
-    "endDate": "2026-12-02T23:45:00+05:30",
-    "duration": "PT1H15M",
-    "price": 199,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia",
-      "Abhinav Anand",
-      "Sachin Kumar Gommaboy"
-    ],
-    "languages": [
-      "Hinglish",
-      "Hindi"
-    ],
-    "sessionId": "ET00433099@20261202T2230",
-    "date": "Wed 2 Dec",
-    "time": "10:30 PM",
-    "availability": "available",
-    "scrapedAt": "2026-12-02T12:49:46.540Z"
-  },
-  {
-    "category": "Stand up Comedy",
     "language": [],
     "regionCode": "BANG",
     "eventId": "ET00453914",
@@ -612,10 +576,10 @@
     "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-best-in-standup-koramangala-0-2026-5-8-t-1-49-22.jpg",
     "venue": "Ministry Of Comedy: Koramangala",
     "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-12-03T22:30:00+05:30",
-    "endDate": "2026-12-03T23:55:00+05:30",
+    "startDate": "2026-12-12T22:00:00+05:30",
+    "endDate": "2026-12-12T23:30:00+05:30",
     "duration": "PT1H25M",
-    "price": 199,
+    "price": 250,
     "currency": "INR",
     "performers": [
       "Manish Jain (Comic)",
@@ -626,8 +590,8 @@
       "Hindi"
     ],
     "sessionId": "ET00453914@20261203T2230",
-    "date": "Thu 3 Dec",
-    "time": "10:30 PM",
+    "date": "Sat 12 Dec",
+    "time": "10:00 PM",
     "availability": "available",
     "scrapedAt": "2026-12-02T20:18:31.677Z",
     "posterPhotos": [
@@ -640,38 +604,6 @@
         "url": "https://ministryofcomedy.in/mics/comics/abhinav-anand.jpg?v=2026-10-17T09%3A02%3A16.554Z"
       }
     ]
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
-    "eventId": "ET00420407",
-    "title": "Very Late Night Comedy Show! (Koramangala)",
-    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-12-03T23:59:00+05:30",
-    "endDate": "2026-12-04T01:14:00+05:30",
-    "duration": "PT1H15M",
-    "price": 250,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia",
-      "Vaibhav Karn"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00420407@20261203T2359",
-    "date": "Thu 3 Dec",
-    "time": "11:59 PM",
-    "availability": "available",
-    "scrapedAt": "2026-12-02T20:18:57.626Z"
   },
   {
     "category": "Stand up Comedy",
@@ -700,7 +632,13 @@
     "date": "Fri 4 Dec",
     "time": "8:00 PM",
     "availability": "available",
-    "scrapedAt": "2026-12-02T13:23:31.410Z"
+    "scrapedAt": "2026-12-02T13:23:31.410Z",
+    "posterPhotos": [
+      {
+        "name": "Manjeet Sarkar",
+        "url": "https://ministryofcomedy.in/mics/comics/manjeet-sarkar.jpg?v=2026-12-04T11%3A24%3A54.664Z"
+      }
+    ]
   },
   {
     "category": "Stand up Comedy",
@@ -716,7 +654,7 @@
     "startDate": "2026-12-04T22:00:00+05:30",
     "endDate": "2026-12-04T23:25:00+05:30",
     "duration": "PT1H25M",
-    "price": 225,
+    "price": 199,
     "currency": "INR",
     "performers": [
       "Manish Jain (Comic)",
@@ -746,38 +684,6 @@
     "category": "Stand up Comedy",
     "language": [],
     "regionCode": "BANG",
-    "eventId": "ET00420407",
-    "title": "Very Late Night Comedy Show! (Koramangala)",
-    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-12-04T23:59:00+05:30",
-    "endDate": "2026-12-05T01:14:00+05:30",
-    "duration": "PT1H15M",
-    "price": 250,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia",
-      "Vaibhav Karn"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00420407@20261204T2359",
-    "date": "Fri 4 Dec",
-    "time": "11:59 PM",
-    "availability": "available",
-    "scrapedAt": "2026-12-02T20:18:57.626Z"
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
     "eventId": "ETBROQ5473",
     "title": "Manjeet Sarkar's Warm Up!",
     "description": "Book online tickets for Manjeet Sarkar's Warm Up! in Bengaluru on BookMyShow which is a comedy-shows event",
@@ -801,7 +707,13 @@
     "date": "Sat 5 Dec",
     "time": "4:00 PM",
     "availability": "available",
-    "scrapedAt": "2026-12-02T13:23:31.410Z"
+    "scrapedAt": "2026-12-02T13:23:31.410Z",
+    "posterPhotos": [
+      {
+        "name": "Manjeet Sarkar",
+        "url": "https://ministryofcomedy.in/mics/comics/manjeet-sarkar.jpg?v=2026-12-04T11%3A24%3A54.664Z"
+      }
+    ]
   },
   {
     "category": "Stand up Comedy",
@@ -829,7 +741,13 @@
     "date": "Sat 5 Dec",
     "time": "6:00 PM",
     "availability": "available",
-    "scrapedAt": "2026-11-11T11:45:24.376Z"
+    "scrapedAt": "2026-11-11T11:45:24.376Z",
+    "posterPhotos": [
+      {
+        "name": "Ashutosh Jamadagni",
+        "url": "https://ministryofcomedy.in/mics/comics/ashutosh-jamadagani.jpg?v=2026-12-05T07%3A57%3A50.308Z"
+      }
+    ]
   },
   {
     "title": "Main Ab Bhi Wahin Hun",
@@ -840,9 +758,6 @@
     "regionCode": "BANG",
     "language": [
       "hindi"
-    ],
-    "performers": [
-      "Pankaj Jeena"
     ],
     "description": "Book tickets online for Main Ab Bhi Wahin Hun in Bengaluru on BookMyShow which is a Hindi classic play",
     "venue": "Ministry Of Comedy: Koramangala",
@@ -875,7 +790,7 @@
     "startDate": "2026-12-05T22:00:00+05:30",
     "endDate": "2026-12-05T23:25:00+05:30",
     "duration": "PT1H25M",
-    "price": 250,
+    "price": 199,
     "currency": "INR",
     "performers": [
       "Manish Jain (Comic)",
@@ -900,38 +815,6 @@
         "url": "https://ministryofcomedy.in/mics/comics/abhinav-anand.jpg?v=2026-10-17T09%3A02%3A16.554Z"
       }
     ]
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
-    "eventId": "ET00420407",
-    "title": "Very Late Night Comedy Show! (Koramangala)",
-    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-12-05T23:59:00+05:30",
-    "endDate": "2026-12-06T01:14:00+05:30",
-    "duration": "PT1H15M",
-    "price": 250,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia",
-      "Vaibhav Karn"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00420407@20261205T2359",
-    "date": "Sat 5 Dec",
-    "time": "11:59 PM",
-    "availability": "available",
-    "scrapedAt": "2026-12-02T20:18:57.626Z"
   },
   {
     "category": "Stand up Comedy",
@@ -988,38 +871,6 @@
     "time": "9:00 PM",
     "availability": "available",
     "scrapedAt": "2026-11-27T07:59:35.666Z"
-  },
-  {
-    "category": "Stand up Comedy",
-    "language": [],
-    "regionCode": "BANG",
-    "eventId": "ET00420407",
-    "title": "Very Late Night Comedy Show! (Koramangala)",
-    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
-    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-12-06T23:00:00+05:30",
-    "endDate": "2026-12-07T00:15:00+05:30",
-    "duration": "PT1H15M",
-    "price": 225,
-    "currency": "INR",
-    "performers": [
-      "Manish Jain (Comic)",
-      "Pronoy Chowdhury",
-      "Nisarg Avashia",
-      "Vaibhav Karn"
-    ],
-    "languages": [
-      "Hindi",
-      "Hinglish"
-    ],
-    "sessionId": "ET00420407@20261206T2300",
-    "date": "Sun 6 Dec",
-    "time": "11:00 PM",
-    "availability": "available",
-    "scrapedAt": "2026-12-02T20:18:57.626Z"
   },
   {
     "category": "Stand up Comedy",
@@ -1087,6 +938,46 @@
     "category": "Stand up Comedy",
     "language": [],
     "regionCode": "BANG",
+    "eventId": "ET00436929",
+    "title": "Last Comedy Show of the City! (Koramangala)",
+    "description": "It`s late, you should be sleeping - but we`ve got one more round of laughs before the city shuts down. Join us for a late-night comedy hang at Ministry of Comedy, where the lineup is always funny, the vibe is always loose, and yes... surprise acts do happen. Come for the jokes, stay for the chaos.",
+    "bookingUrl": "https://in.bookmyshow.com/events/shamik-chakrabarti-live/ET00436929",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-last-comedy-show-of-the-city-koramangala-0-2026-6-21-t-16-13-42.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-08T22:30:00+05:30",
+    "endDate": "2026-12-08T23:45:00+05:30",
+    "duration": "PT1H15M",
+    "price": 199,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Abhinav Anand"
+    ],
+    "languages": [
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00436929@20261208T2230",
+    "date": "Tue 8 Dec",
+    "time": "10:30 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-08T11:03:40.697Z",
+    "posterPhotos": [
+      {
+        "name": "Manish Jain (Comic)",
+        "url": "https://ministryofcomedy.in/mics/comics/manish-jain.jpg?v=2026-10-31T09%3A48%3A57.152Z"
+      },
+      {
+        "name": "Abhinav Anand",
+        "url": "https://ministryofcomedy.in/mics/comics/abhinav-anand.jpg?v=2026-10-17T09%3A02%3A16.554Z"
+      }
+    ]
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
     "eventId": "ET00314475",
     "title": "Stand up Comedy Live at Koramangala",
     "description": "Comedy Shots presents Wild comedy nights. Come on down with friends, family, enemies, random strangers,or by yourself for an absurd, edgy, and funny evening as these Bangalore regulars try to crack you up with their jokes. A stand-up comedy night to remember.",
@@ -1113,6 +1004,114 @@
     "time": "9:00 PM",
     "availability": "available",
     "scrapedAt": "2026-12-02T12:51:27.158Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00436929",
+    "title": "Last Comedy Show of the City! (Koramangala)",
+    "description": "It`s late, you should be sleeping - but we`ve got one more round of laughs before the city shuts down. Join us for a late-night comedy hang at Ministry of Comedy, where the lineup is always funny, the vibe is always loose, and yes... surprise acts do happen. Come for the jokes, stay for the chaos.",
+    "bookingUrl": "https://in.bookmyshow.com/events/shamik-chakrabarti-live/ET00436929",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-last-comedy-show-of-the-city-koramangala-0-2026-6-21-t-16-13-42.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-09T22:30:00+05:30",
+    "endDate": "2026-12-09T23:45:00+05:30",
+    "duration": "PT1H15M",
+    "price": 199,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Abhinav Anand"
+    ],
+    "languages": [
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00436929@20261209T2230",
+    "date": "Wed 9 Dec",
+    "time": "10:30 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-08T11:03:40.697Z",
+    "posterPhotos": [
+      {
+        "name": "Manish Jain (Comic)",
+        "url": "https://ministryofcomedy.in/mics/comics/manish-jain.jpg?v=2026-10-31T09%3A48%3A57.152Z"
+      },
+      {
+        "name": "Abhinav Anand",
+        "url": "https://ministryofcomedy.in/mics/comics/abhinav-anand.jpg?v=2026-10-17T09%3A02%3A16.554Z"
+      }
+    ]
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [
+      "hinglish",
+      "hindi"
+    ],
+    "regionCode": "BANG",
+    "eventId": "ET00433099",
+    "title": "Ministry of Comedy Presents! (Koramangala)",
+    "description": "Book online tickets for Ministry of Comedy Presents! (Koramangala) in Bengaluru on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/pilot-gomma-an-aircrash-event-by-gommaboy/ET00433099",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-ministry-of-comedy-presents-koramangala-0-2026-7-26-t-22-45-46.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-10T22:00:00+05:30",
+    "endDate": "2026-12-10T23:15:00+05:30",
+    "duration": "PT1H15M",
+    "price": 199,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Pronoy Chowdhury",
+      "Nisarg Avashia",
+      "Abhinav Anand",
+      "Sachin Kumar Gommaboy"
+    ],
+    "languages": [
+      "Hinglish",
+      "Hindi"
+    ],
+    "sessionId": "ET00433099@20261210T2200",
+    "date": "Thu 10 Dec",
+    "time": "10:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-08T11:04:08.178Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00420407",
+    "title": "Very Late Night Comedy Show! (Koramangala)",
+    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
+    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-10T23:59:00+05:30",
+    "endDate": "2026-12-11T01:14:00+05:30",
+    "duration": "PT1H15M",
+    "price": 225,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Pronoy Chowdhury",
+      "Nisarg Avashia",
+      "Vaibhav Karn"
+    ],
+    "languages": [
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00420407@20261210T2359",
+    "date": "Thu 10 Dec",
+    "time": "11:59 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-08T11:12:44.467Z"
   },
   {
     "title": "Mohd Suhel Live",
@@ -1151,6 +1150,38 @@
         "url": "https://ministryofcomedy.in/mics/comics/mohd-suhel.jpg?v=2026-10-26T21%3A46%3A14.115Z"
       }
     ]
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00420407",
+    "title": "Very Late Night Comedy Show! (Koramangala)",
+    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
+    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-11T23:59:00+05:30",
+    "endDate": "2026-12-12T01:14:00+05:30",
+    "duration": "PT1H15M",
+    "price": 225,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Pronoy Chowdhury",
+      "Nisarg Avashia",
+      "Vaibhav Karn"
+    ],
+    "languages": [
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00420407@20261211T2359",
+    "date": "Fri 11 Dec",
+    "time": "11:59 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-08T11:12:44.467Z"
   },
   {
     "title": "Yogi Mayandi and Friends- A Tamil Comedy Show",
@@ -1224,6 +1255,38 @@
     ]
   },
   {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00420407",
+    "title": "Very Late Night Comedy Show! (Koramangala)",
+    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
+    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-12T23:59:00+05:30",
+    "endDate": "2026-12-13T01:14:00+05:30",
+    "duration": "PT1H15M",
+    "price": 225,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Pronoy Chowdhury",
+      "Nisarg Avashia",
+      "Vaibhav Karn"
+    ],
+    "languages": [
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00420407@20261212T2359",
+    "date": "Sat 12 Dec",
+    "time": "11:59 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-08T11:12:44.467Z"
+  },
+  {
     "title": "Mohd Suhel Live",
     "category": "Stand up Comedy",
     "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-mohd-suhel-live-0-2026-7-25-t-16-49-9.jpg",
@@ -1288,6 +1351,38 @@
     "time": "9:00 PM",
     "availability": "available",
     "scrapedAt": "2026-11-27T07:59:51.337Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00420407",
+    "title": "Very Late Night Comedy Show! (Koramangala)",
+    "description": "Badhiya show hoga. Last show in the city, there`s no stand-up comedy show in the city after this. Great vibe, killer acoustics, and a handpicked lineup that always delivers laughs — from rising talent to seasoned pros. We’ve got a 4.5-star rating on Google for a reason: people leave happier than they came. Come for the comedy, stay for the mood.",
+    "bookingUrl": "https://in.bookmyshow.com/events/kaafi-mazzedaar-jokes-koramangala/ET00420407",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-very-late-night-comedy-show-koramangala-0-2025-2-8-t-11-58-53.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-13T23:00:00+05:30",
+    "endDate": "2026-12-14T00:15:00+05:30",
+    "duration": "PT1H15M",
+    "price": 225,
+    "currency": "INR",
+    "performers": [
+      "Manish Jain (Comic)",
+      "Pronoy Chowdhury",
+      "Nisarg Avashia",
+      "Vaibhav Karn"
+    ],
+    "languages": [
+      "Hindi",
+      "Hinglish"
+    ],
+    "sessionId": "ET00420407@20261213T2300",
+    "date": "Sun 13 Dec",
+    "time": "11:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-08T11:12:44.467Z"
   },
   {
     "category": "Stand up Comedy",

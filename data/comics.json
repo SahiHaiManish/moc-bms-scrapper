@@ -28,6 +28,12 @@
       "reel": "https://www.instagram.com/reel/DMIOYL7PxUv/"
     },
     {
+      "name": "Abhishek Nilabh Singh",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DgfoUpGyBNh/"
+    },
+    {
       "id": "abijit-ganguly",
       "name": "Abijit Ganguly",
       "aliases": [
@@ -79,6 +85,13 @@
       ],
       "photo": "/mics/comics/ajay-rathore.jpg?v=2026-10-23T11%3A44%3A21.950Z",
       "reel": null
+    },
+    {
+      "id": "akashi-baghel",
+      "name": "Akashi Baghel",
+      "aliases": [],
+      "photo": "/mics/comics/akashi-baghel.jpg?v=2026-12-05T08%3A00%3A10.356Z",
+      "reel": "https://www.instagram.com/reel/DMc0zsdIfXl/"
     },
     {
       "id": "akshat",
@@ -149,6 +162,13 @@
       "reel": null
     },
     {
+      "id": "ashutosh-jamadagani",
+      "name": "Ashutosh Jamadagni",
+      "aliases": [],
+      "photo": "/mics/comics/ashutosh-jamadagani.jpg?v=2026-12-05T07%3A57%3A50.308Z",
+      "reel": "https://www.instagram.com/reel/DcvAayYuNf5/"
+    },
+    {
       "id": "ashwin-srinivas",
       "name": "ashwin srinivas",
       "aliases": [],
@@ -165,9 +185,14 @@
       "reel": null
     },
     {
+      "id": "bakarmax",
       "name": "Bakarmax",
-      "aliases": [],
-      "photo": null,
+      "aliases": [
+        "sumit",
+        "sumit drew",
+        "bakarmax"
+      ],
+      "photo": "/mics/comics/bakarmax.jpg?v=2026-12-04T11%3A17%3A49.215Z",
       "reel": "https://www.instagram.com/reel/DblSJqVNQtc/"
     },
     {
@@ -216,7 +241,7 @@
       "name": "Divyanshu Bajpai",
       "aliases": [],
       "photo": null,
-      "reel": "https://www.instagram.com/reel/DcrNjtXTShY/"
+      "reel": "https://www.instagram.com/reel/DctYhlzBaAo/"
     },
     {
       "name": "Fazal Ahmad",
@@ -371,6 +396,15 @@
       "reel": "https://www.instagram.com/reel/DcyNI7ISZjd/"
     },
     {
+      "id": "manjeet-sarkar",
+      "name": "Manjeet Sarkar",
+      "aliases": [
+        "sarkar"
+      ],
+      "photo": "/mics/comics/manjeet-sarkar.jpg?v=2026-12-04T11%3A24%3A54.664Z",
+      "reel": "https://www.instagram.com/reel/DQm83OPCfGF/"
+    },
+    {
       "id": "manoj-prabakar",
       "name": "Manoj Prabakar",
       "aliases": [
@@ -468,10 +502,20 @@
       "reel": null
     },
     {
-      "name": "Oscar",
+      "id": "oscar",
+      "name": "Oscar Jospeh",
+      "aliases": [
+        "Oscar"
+      ],
+      "photo": "/mics/comics/oscar.jpg?v=2026-12-04T11%3A03%3A41.761Z",
+      "reel": "https://www.instagram.com/reel/DDerdIYtIFm/"
+    },
+    {
+      "id": "pankaj-jeena",
+      "name": "Pankaj Jeena",
       "aliases": [],
-      "photo": null,
-      "reel": "https://www.instagram.com/reel/C-nruYIy39V/"
+      "photo": "/mics/comics/pankaj-jeena.jpg?v=2026-12-05T07%3A58%3A40.313Z",
+      "reel": "https://www.instagram.com/reel/CpVO62zjeyg/"
     },
     {
       "name": "Prithvi Raj",
@@ -528,7 +572,7 @@
       "name": "Rakshith Manandi",
       "aliases": [],
       "photo": null,
-      "reel": "https://www.instagram.com/reel/DcYffuLoTgc/"
+      "reel": "https://www.instagram.com/reel/DcQz_SEI0uZ/"
     },
     {
       "id": "ruchi-kumari",
@@ -590,6 +634,12 @@
       "aliases": [],
       "photo": "/mics/comics/sarat-uday.jpg?v=2026-10-23T11%3A45%3A05.498Z",
       "reel": null
+    },
+    {
+      "name": "Satyam jordan",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DVyUIeUCT6F/"
     },
     {
       "id": "shanon-harris",
