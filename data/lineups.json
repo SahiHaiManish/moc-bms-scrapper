@@ -1,3 +1,137 @@
 {
-  "lineups": []
+  "lineups": [
+    {
+      "slot": "20261209T2230",
+      "day": "Wednesday",
+      "time": "10:30 PM",
+      "performers": [
+        "Akash Nath",
+        "Umesh Kanojia",
+        "prasiddh",
+        "ROHAN BHATT",
+        "Manish Jain",
+        "Tanmay Ganhotra",
+        "Nisarg Avashia"
+      ],
+      "photos": [
+        {
+          "name": "Akash Nath",
+          "url": "/mics/comics/akash-nath.jpg?v=2026-12-09T07%3A05%3A28.226Z"
+        },
+        {
+          "name": "Tanmay Ganhotra",
+          "url": "/mics/comics/tanmay-ganhotra.jpg?v=2026-12-09T07%3A12%3A54.406Z"
+        }
+      ],
+      "reels": [
+        {
+          "name": "Akash Nath",
+          "url": "https://www.instagram.com/reel/DGp6BW-SutE/"
+        },
+        {
+          "name": "Manish Jain",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        },
+        {
+          "name": "Nisarg Avashia",
+          "url": "https://www.instagram.com/reel/DUqHtF7jKuD/"
+        }
+      ],
+      "publishedAt": "2026-12-09T07:59:15.610Z"
+    },
+    {
+      "slot": "20261210T2200",
+      "day": "Thursday",
+      "time": "10:00 PM",
+      "performers": [
+        "Garima Raonta",
+        "prasiddh",
+        "Kashni Bathla",
+        "Harshit Singh Tomar",
+        "Nisarg",
+        "Manish",
+        "Vishal"
+      ],
+      "photos": [
+        {
+          "name": "Garima Raonta",
+          "url": "/mics/comics/garima-raonta.jpg?v=2026-12-09T07%3A09%3A58.042Z"
+        },
+        {
+          "name": "Kashni Bathla",
+          "url": "/mics/comics/kashni-bathla.jpg?v=2026-10-26T21%3A33%3A18.952Z"
+        }
+      ],
+      "reels": [
+        {
+          "name": "Garima Raonta",
+          "url": "https://www.instagram.com/reel/DelwChLzOpk/"
+        },
+        {
+          "name": "Nisarg",
+          "url": "https://www.instagram.com/reel/DUqHtF7jKuD/"
+        },
+        {
+          "name": "Manish",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        },
+        {
+          "name": "Vishal",
+          "url": "https://www.instagram.com/reel/DQyd4xIkwDT/"
+        }
+      ],
+      "publishedAt": "2026-12-10T15:01:05.523Z"
+    },
+    {
+      "slot": "20261210T2359",
+      "day": "Thursday",
+      "time": "11:59 PM",
+      "performers": [
+        "Dakshit",
+        "Raghav Batra",
+        "Manish",
+        "Abhishek Nilabh Singh",
+        "Nisarg",
+        "Ruchi",
+        "Shivam Lakhanpal"
+      ],
+      "photos": [
+        {
+          "name": "Ruchi",
+          "url": "/mics/comics/ruchi-kumari.jpg?v=2026-10-17T09%3A10%3A57.352Z"
+        },
+        {
+          "name": "Shivam Lakhanpal",
+          "url": "/mics/comics/shivam-lakhanpal.jpg?v=2026-10-26T21%3A53%3A17.147Z"
+        }
+      ],
+      "reels": [
+        {
+          "name": "Dakshit",
+          "url": "https://www.instagram.com/reel/DeJ3LnpvjOw/"
+        },
+        {
+          "name": "Manish",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        },
+        {
+          "name": "Abhishek Nilabh Singh",
+          "url": "https://www.instagram.com/reel/DgfoUpGyBNh/"
+        },
+        {
+          "name": "Nisarg",
+          "url": "https://www.instagram.com/reel/DUqHtF7jKuD/"
+        },
+        {
+          "name": "Ruchi",
+          "url": "https://www.instagram.com/reel/DecFFtPtiPO/"
+        },
+        {
+          "name": "Shivam Lakhanpal",
+          "url": "https://www.instagram.com/reel/DQ_6ZOckuTI/"
+        }
+      ],
+      "publishedAt": "2026-12-10T15:05:29.681Z"
+    }
+  ]
 }

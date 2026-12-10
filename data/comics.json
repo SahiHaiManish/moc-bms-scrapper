@@ -87,6 +87,13 @@
       "reel": null
     },
     {
+      "id": "akash-nath",
+      "name": "Akash Nath",
+      "aliases": [],
+      "photo": "/mics/comics/akash-nath.jpg?v=2026-12-09T07%3A05%3A28.226Z",
+      "reel": "https://www.instagram.com/reel/DGp6BW-SutE/"
+    },
+    {
       "id": "akashi-baghel",
       "name": "Akashi Baghel",
       "aliases": [],
@@ -254,6 +261,13 @@
       "aliases": [],
       "photo": null,
       "reel": "https://www.instagram.com/reel/Db3ANhrIZ7K/"
+    },
+    {
+      "id": "garima-raonta",
+      "name": "Garima Raonta",
+      "aliases": [],
+      "photo": "/mics/comics/garima-raonta.jpg?v=2026-12-09T07%3A09%3A58.042Z",
+      "reel": "https://www.instagram.com/reel/DelwChLzOpk/"
     },
     {
       "id": "gaurav-madaan",
@@ -719,6 +733,12 @@
       "reel": "https://www.instagram.com/reel/DNNK0LYy5qf/"
     },
     {
+      "name": "Sumit Kumar",
+      "aliases": [],
+      "photo": null,
+      "reel": "https://www.instagram.com/reel/DfZf8QvqLWT/"
+    },
+    {
       "id": "sumit-naganath",
       "name": "Sumit Naganath",
       "aliases": [],
@@ -730,6 +750,13 @@
       "aliases": [],
       "photo": null,
       "reel": "https://www.instagram.com/reel/Ceveay7hskq/"
+    },
+    {
+      "id": "tanmay-ganhotra",
+      "name": "Tanmay Ganhotra",
+      "aliases": [],
+      "photo": "/mics/comics/tanmay-ganhotra.jpg?v=2026-12-09T07%3A12%3A54.406Z",
+      "reel": null
     },
     {
       "id": "vaibhav-arora",

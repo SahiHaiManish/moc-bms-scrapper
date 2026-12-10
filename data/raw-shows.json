@@ -470,60 +470,6 @@
     "scrapedAt": "2026-11-24T04:36:54.858Z"
   },
   {
-    "title": "DUMP HIM storytelling",
-    "category": "Stand up Comedy",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-dump-him-then-swipe-right-0-2026-6-30-t-11-48-1.jpg",
-    "bookingUrl": "https://in.bookmyshow.com/events/dump-him-breakup-comedy/ET00487524",
-    "eventId": "ET00487524",
-    "regionCode": "BANG",
-    "language": [
-      "hindi"
-    ],
-    "description": "Book online tickets for DUMP HIM storytelling in Mumbai on BookMyShow which is a comedy-shows event happening at Ministry Of Comedy: Koramangala",
-    "startDate": "2026-11-28T18:00:00+05:30",
-    "endDate": "2026-11-28T19:30:00+05:30",
-    "price": 299,
-    "currency": "INR",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "sessionId": "ET00487524@20261128T1800",
-    "date": "Sat 28 Nov",
-    "time": "6:00 PM",
-    "availability": "available",
-    "scrapedAt": "2026-11-03T15:05:58.344Z"
-  },
-  {
-    "title": "SWIPE RIGHT matchmaking",
-    "category": "Stand up Comedy",
-    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-swipe-right-matchmaking-0-2026-6-30-t-11-47-5.jpg",
-    "bookingUrl": "https://in.bookmyshow.com/events/swipe-right-dating-comedy/ET00453622",
-    "eventId": "ET00453622",
-    "regionCode": "BANG",
-    "language": [
-      "hindi",
-      "english"
-    ],
-    "description": "Dating apps are dead, so we use comedy for matchmaking single people! While others can just watch the show and enjoy. We’ve done 20+ shows across six cities of India. Swipe Right is India’s only matchmaking standup comedy show where we match single women on stage, with single people in the audience. Real conversations between strangers! PS: This show will be recorded, and your faces will be visible in our social media content.",
-    "venue": "Ministry Of Comedy: Koramangala",
-    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
-    "startDate": "2026-11-28T20:00:00+05:30",
-    "endDate": "2026-11-28T21:30:00+05:30",
-    "duration": "PT1H30M",
-    "price": 349,
-    "currency": "INR",
-    "performers": [
-      "Rajat Taneja"
-    ],
-    "languages": [
-      "Hindi",
-      "English"
-    ],
-    "sessionId": "ET00453622@20261128T2000",
-    "date": "Sat 28 Nov",
-    "time": "8:00 PM",
-    "availability": "available",
-    "scrapedAt": "2026-11-03T15:06:16.163Z"
-  },
-  {
     "category": "Stand up Comedy",
     "language": [],
     "regionCode": "BANG",
@@ -1573,6 +1519,68 @@
   },
   {
     "category": "Stand up Comedy",
+    "language": [
+      "hindi"
+    ],
+    "regionCode": "BANG",
+    "eventId": "ET00487524",
+    "title": "DUMP HIM then Swipe Right",
+    "description": "Book online tickets for DUMP HIM then Swipe Right in Mumbai on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/dump-him-breakup-comedy/ET00487524",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-dump-him-then-swipe-right-0-2026-6-30-t-11-48-1.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-19T18:00:00+05:30",
+    "endDate": "2026-12-19T19:30:00+05:30",
+    "duration": "PT1H30M",
+    "price": 299,
+    "currency": "INR",
+    "performers": [
+      "Rajat Taneja"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "sessionId": "ET00487524@20261219T1800",
+    "date": "Sat 19 Dec",
+    "time": "6:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-10T15:22:13.086Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [
+      "hindi",
+      "english"
+    ],
+    "regionCode": "BANG",
+    "eventId": "ET00453622",
+    "title": "SWIPE RIGHT matchmaking",
+    "description": "Dating apps are dead, so we use comedy for matchmaking single people! While others can just watch the show and enjoy. We’ve done 20+ shows across six cities of India. Swipe Right is India’s only matchmaking standup comedy show where we match single women on stage, with single people in the audience. Real conversations between strangers! PS: This show will be recorded, and your faces will be visible in our social media content.",
+    "bookingUrl": "https://in.bookmyshow.com/events/swipe-right-dating-comedy/ET00453622",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-swipe-right-matchmaking-0-2026-6-30-t-11-47-5.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-19T20:00:00+05:30",
+    "endDate": "2026-12-19T21:30:00+05:30",
+    "duration": "PT1H30M",
+    "price": 349,
+    "currency": "INR",
+    "performers": [
+      "Rajat Taneja"
+    ],
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "sessionId": "ET00453622@20261219T2000",
+    "date": "Sat 19 Dec",
+    "time": "8:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-10T15:20:33.549Z"
+  },
+  {
+    "category": "Stand up Comedy",
     "language": [],
     "regionCode": "BANG",
     "eventId": "ET00398271",
@@ -1598,6 +1606,35 @@
     "time": "5:00 PM",
     "availability": "available",
     "scrapedAt": "2026-12-02T13:24:51.833Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET17A43FYG",
+    "title": "Polite Banter by Abijit Ganguly ",
+    "description": "Book online tickets for Polite Banter by Abijit Ganguly in Bengaluru on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/polite-banter-by-abijit-ganguly/et17a43fyg",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-polite-banter-by-abijit-ganguly-0-2026-11-18-t-9-20-49.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2026-12-20T19:00:00+05:30",
+    "endDate": "2026-12-20T20:15:00+05:30",
+    "duration": "PT1H15M",
+    "price": 499,
+    "currency": "INR",
+    "performers": [
+      "Abijit Ganguly"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "sessionId": "et17a43fyg@20261220T1900",
+    "date": "Sun 20 Dec",
+    "time": "7:00 PM",
+    "availability": "available",
+    "scrapedAt": "2026-12-10T15:17:42.401Z"
   },
   {
     "title": "AIR 1: Standup Comedy by Harshit Mahawar",
@@ -1659,5 +1696,29 @@
     "time": "8:00 PM",
     "availability": "available",
     "scrapedAt": "2026-12-02T13:25:10.347Z"
+  },
+  {
+    "category": "Stand up Comedy",
+    "language": [],
+    "regionCode": "BANG",
+    "eventId": "ET00493183",
+    "title": "Gautham Govindan Live - Trial Show",
+    "description": "Book online tickets for Gautham Govindan Live - Trial Show in Bengaluru on BookMyShow which is a comedy-shows event",
+    "bookingUrl": "https://in.bookmyshow.com/events/gautham-govindan-live/ET00493183",
+    "image": "https://assets-in.bmscdn.com/nmcms/events/banner/desktop/media-desktop-gautham-govindan-live-0-2026-3-28-t-4-9-45.jpg",
+    "venue": "Ministry Of Comedy: Koramangala",
+    "address": "1018, Opp. Wooden Street, 80 Feet Road, 4th Block, Koramangala, Bengaluru, Karnataka 560034, India",
+    "startDate": "2027-01-12T20:00:00+05:30",
+    "endDate": "2027-01-12T21:00:00+05:30",
+    "duration": "PT1H",
+    "price": 399,
+    "currency": "INR",
+    "performers": [
+      "Gautham Govindan"
+    ],
+    "languages": [
+      "English"
+    ],
+    "scrapedAt": "2026-12-10T15:18:58.637Z"
   }
 ]
