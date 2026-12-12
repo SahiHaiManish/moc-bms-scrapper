@@ -364,7 +364,7 @@
         "kelt sreshth"
       ],
       "photo": "/mics/comics/kelt-sreshth.jpg?v=2026-10-23T11%3A44%3A56.590Z",
-      "reel": null
+      "reel": "https://www.instagram.com/reel/CZe-Rlkg-BM/"
     },
     {
       "id": "kishore-raghunathan",
@@ -426,6 +426,15 @@
         "prabhakar"
       ],
       "photo": "/mics/comics/manoj-prabakar.jpg?v=2026-10-17T09%3A24%3A24.878Z",
+      "reel": null
+    },
+    {
+      "id": "mayandi-k-r",
+      "name": "Mayandi K. R.",
+      "aliases": [
+        "mayandi"
+      ],
+      "photo": "/mics/comics/mayandi-k-r.jpg?v=2026-12-12T06%3A06%3A25.931Z",
       "reel": null
     },
     {
@@ -796,6 +805,13 @@
       "aliases": [],
       "photo": null,
       "reel": "https://www.instagram.com/reel/DarQA-jgoyJ/"
+    },
+    {
+      "id": "yogi",
+      "name": "Yogi (Stand Up Comedian)",
+      "aliases": [],
+      "photo": "/mics/comics/yogi.jpg?v=2026-12-12T06%3A06%3A43.137Z",
+      "reel": null
     }
   ]
 }
