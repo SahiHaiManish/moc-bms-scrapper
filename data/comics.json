@@ -101,6 +101,13 @@
       "reel": "https://www.instagram.com/reel/DMc0zsdIfXl/"
     },
     {
+      "id": "akhil-nair",
+      "name": "Akhil Nair",
+      "aliases": [],
+      "photo": "/mics/comics/akhil-nair.jpg?v=2026-12-13T09%3A10%3A46.995Z",
+      "reel": "https://www.instagram.com/reel/DfheXhhyRSV/"
+    },
+    {
       "id": "akshat",
       "name": "Akshat",
       "aliases": [
@@ -719,6 +726,13 @@
       "reel": "https://www.instagram.com/reel/Ddil4nDuhJq/"
     },
     {
+      "id": "shrikant-mandlik",
+      "name": "Shrikant Mandlik",
+      "aliases": [],
+      "photo": "/mics/comics/shrikant-mandlik.jpg?v=2026-12-12T15%3A31%3A24.266Z",
+      "reel": "https://www.instagram.com/reel/DcQzxRDv31N/"
+    },
+    {
       "id": "shubham-pujari",
       "name": "Shubham Pujari",
       "aliases": [],
@@ -805,6 +819,15 @@
       "aliases": [],
       "photo": null,
       "reel": "https://www.instagram.com/reel/DarQA-jgoyJ/"
+    },
+    {
+      "id": "vrinda",
+      "name": "Vrinda Bhagchandani",
+      "aliases": [
+        "Vrinda"
+      ],
+      "photo": "/mics/comics/vrinda.jpg?v=2026-12-12T15%3A29%3A41.086Z",
+      "reel": "https://www.instagram.com/reel/DNIv21LICK_/"
     },
     {
       "id": "yogi",

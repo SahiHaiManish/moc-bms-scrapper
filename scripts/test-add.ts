@@ -208,6 +208,13 @@ const TWO_DAYS = { [ist(1)]: ["8:00 PM", "10:00 PM"], [ist(2)]: ["6:30 PM"] };
     assert.ok(forced.kind === "added" && forced.needsAllowList === true && forced.records.length === 3);
   });
 
+  await test("a page that names no venue is added when the venue's own date list has dates", async () => {
+    const noVenue = editEvent(EVENT_HTML, (e) => { delete e.location; });
+    const out = await addEvent(fakePage(noVenue, dateTimePage(TWO_DAYS)), LINK, []);
+    assert.ok(out.kind === "added" && out.needsAllowList === true && /doesn't name a venue/.test(out.note ?? ""), JSON.stringify(out).slice(0, 200));
+    assert.equal(out.kind === "added" && out.records.length, 3);
+  });
+
   await test("a page that can't be read is reported, not saved", async () => {
     const out = await addEvent(fakePage("<html><body>captcha</body></html>", dateTimePage(TWO_DAYS)), LINK, []);
     assert.equal(out.kind, "failed");

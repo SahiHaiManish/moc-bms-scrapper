@@ -124,7 +124,12 @@ export async function addEvent(
   // that, but only on purpose (--force).
   const normalCheck = isAtVenue({ ...details, eventId: link.eventId }, VENUE, ALLOWED_EVENTS);
 
-  if (!normalCheck.ok && !opts.force) {
+  // BookMyShow's newer event pages often don't name a venue at all. We open
+  // the date list for OUR venue code (…/date-time/MCBK), so if that list has
+  // dates the show is ours. Only a venue that is named AND different is refused.
+  const venueUnnamed = !normalCheck.ok && !(details.venue ?? "").trim() && sessions.length > 0;
+
+  if (!normalCheck.ok && !venueUnnamed && !opts.force) {
     return { kind: "refused", title, reason: normalCheck.reason };
   }
 
@@ -148,7 +153,9 @@ export async function addEvent(
   const scrapedAt = now.toISOString();
 
   let records: any[];
-  let note: string | undefined;
+  let note: string | undefined = venueUnnamed
+    ? `The event page doesn't name a venue; added because ${VENUE.code} has dates for it.`
+    : undefined;
 
   if (sessions.length) {
     records = sessionRecords(base, details, sessions, scrapedAt);
@@ -160,7 +167,7 @@ export async function addEvent(
     }
 
     records = [{ ...base, venue: details.venue || VENUE.name, scrapedAt }];
-    note = "Couldn't read the full list of dates, so only the date in the event data was added.";
+    note = (note ? note + " " : "") + "Couldn't read the full list of dates, so only the date in the event data was added.";
   }
 
   return {
