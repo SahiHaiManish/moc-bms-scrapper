@@ -16,7 +16,7 @@
  */
 
 /**
- * Finds the date tabs ("TUE 28 JUL", "Fri, 9 Oct", ...).
+ * Finds the date tabs ("TUE 28 JUL", "Fri, 9 Oct", "Tue 12 Jan 27", ...).
  * Returns [{ index, label, disabled }] in DOM order.
  *
  * Pass 1 requires a weekday in the text (very low false-positive rate).
@@ -26,8 +26,8 @@
 export const SCAN_DATE_TABS = String.raw`(function () {
   var skipVis = !!window.__MOC_SKIP_VISIBILITY;
 
-  var WITH_WEEKDAY = /^(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*\d{1,2}(?:st|nd|rd|th)?\s*,?\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?:\s*,?\s*\d{4})?$/i;
-  var NO_WEEKDAY = /^\d{1,2}(?:st|nd|rd|th)?\s*,?\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?:\s*,?\s*\d{4})?$/i;
+  var WITH_WEEKDAY = /^(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?,?\s*\d{1,2}(?:st|nd|rd|th)?\s*,?\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?:\s*,?\s*(?:\d{4}|\d{2}))?$/i;
+  var NO_WEEKDAY = /^\d{1,2}(?:st|nd|rd|th)?\s*,?\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?(?:\s*,?\s*(?:\d{4}|\d{2}))?$/i;
   var CLICKABLE = 'button,[role="button"],[role="tab"],[role="option"],a,li';
 
   function text(el) {

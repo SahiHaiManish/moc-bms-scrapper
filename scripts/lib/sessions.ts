@@ -104,14 +104,19 @@ const MO = "(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)";
 
 // "Tue 28 Jul", "TUE28JUL", "Tue, 28 Jul 2026", "28th Jul"
 const DAY_FIRST = new RegExp(
-  `^(?:${WD}[a-z]*\\.?,?\\s*)?(\\d{1,2})(?:st|nd|rd|th)?\\s*,?\\s*${MO}[a-z]*\\.?(?:\\s*,?\\s*(\\d{4}))?$`,
+  `^(?:${WD}[a-z]*\\.?,?\\s*)?(\\d{1,2})(?:st|nd|rd|th)?\\s*,?\\s*${MO}[a-z]*\\.?(?:\\s*,?\\s*(\\d{4}|\\d{2}))?$`,
   "i"
 );
 // "Tue, Jul 28", "Jul 28 2026"
 const MONTH_FIRST = new RegExp(
-  `^(?:${WD}[a-z]*\\.?,?\\s*)?${MO}[a-z]*\\.?\\s*(\\d{1,2})(?:st|nd|rd|th)?(?:\\s*,?\\s*(\\d{4}))?$`,
+  `^(?:${WD}[a-z]*\\.?,?\\s*)?${MO}[a-z]*\\.?\\s*(\\d{1,2})(?:st|nd|rd|th)?(?:\\s*,?\\s*(\\d{4}|\\d{2}))?$`,
   "i"
 );
+
+/** "27" -> 2027 (BookMyShow now writes "Tue 12 Jan 27") */
+function fullYear(y: number): number {
+  return y < 100 ? 2000 + y : y;
+}
 
 export function parseDateLabel(label: string): ParsedDateLabel | null {
   const t = label.replace(/\s+/g, " ").trim();
@@ -122,7 +127,7 @@ export function parseDateLabel(label: string): ParsedDateLabel | null {
       weekday: m[1] ? WEEKDAYS[m[1].toLowerCase()] : undefined,
       day: Number(m[2]),
       month: MONTHS[m[3].toLowerCase()],
-      year: m[4] ? Number(m[4]) : undefined,
+      year: m[4] ? fullYear(Number(m[4])) : undefined,
     };
   }
 
@@ -132,7 +137,7 @@ export function parseDateLabel(label: string): ParsedDateLabel | null {
       weekday: m[1] ? WEEKDAYS[m[1].toLowerCase()] : undefined,
       day: Number(m[3]),
       month: MONTHS[m[2].toLowerCase()],
-      year: m[4] ? Number(m[4]) : undefined,
+      year: m[4] ? fullYear(Number(m[4])) : undefined,
     };
   }
 

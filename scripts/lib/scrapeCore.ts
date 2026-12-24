@@ -206,6 +206,7 @@ console.log("====================================");
         eventId: details.eventId || eventIdFromUrl(url),
         fallbackDateIso: details.startDate || undefined,
         venueCode: VENUE.code,
+        venueName: VENUE.nameIncludes,
       }
     );
 

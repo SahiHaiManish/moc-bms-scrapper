@@ -1,33 +1,112 @@
 {
   "lineups": [
     {
-      "slot": "20261221T2230",
-      "day": "Monday",
+      "slot": "20261223T2230",
+      "day": "Wednesday",
       "time": "10:30 PM",
       "performers": [
-        "Taral shah",
-        "Gaurav Singh",
-        "Himanshu chouhan",
-        "Medha Sharma",
-        "Bhavesh",
-        "Nisarg"
+        "Minahaj Khan",
+        "Nisarg",
+        "Manish Jain",
+        "Rohit",
+        "Neha Bobde",
+        "HARSHIT MAHAWAR",
+        "Devashish Mulye"
       ],
       "photos": [],
       "reels": [
         {
-          "name": "Gaurav Singh",
-          "url": "https://www.instagram.com/reel/Da7JQ_KxFlh/"
-        },
-        {
-          "name": "Bhavesh",
-          "url": "https://www.instagram.com/reel/DcxZRbmIGSc/"
+          "name": "Minahaj Khan",
+          "url": "https://www.instagram.com/reel/DVDZWXojWjA/"
         },
         {
           "name": "Nisarg",
           "url": "https://www.instagram.com/reel/DUqHtF7jKuD/"
+        },
+        {
+          "name": "Manish Jain",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        },
+        {
+          "name": "Neha Bobde",
+          "url": "https://www.instagram.com/reel/DOWHKeOk54n/"
+        },
+        {
+          "name": "HARSHIT MAHAWAR",
+          "url": "https://www.instagram.com/reel/DZFbhqzhmxq/"
+        },
+        {
+          "name": "Devashish Mulye",
+          "url": "https://www.instagram.com/reel/DAOV46rPWzU/"
         }
       ],
-      "publishedAt": "2026-12-21T16:36:35.474Z"
+      "publishedAt": "2026-12-23T17:14:02.286Z"
+    },
+    {
+      "slot": "20261224T2200",
+      "day": "Thursday",
+      "time": "10:00 PM",
+      "performers": [
+        "Aman Mishra",
+        "HARSHIT MAHAWAR",
+        "Nayab sadaf",
+        "Somnath PAdhy",
+        "Prasiddh Shetty",
+        "Manish",
+        "Abhinav Anand"
+      ],
+      "photos": [],
+      "reels": [
+        {
+          "name": "HARSHIT MAHAWAR",
+          "url": "https://www.instagram.com/reel/DZFbhqzhmxq/"
+        },
+        {
+          "name": "Somnath PAdhy",
+          "url": "https://www.instagram.com/reel/DK9adeFyz1R/"
+        },
+        {
+          "name": "Manish",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        },
+        {
+          "name": "Abhinav Anand",
+          "url": "https://www.instagram.com/reel/DMIOYL7PxUv/"
+        }
+      ],
+      "publishedAt": "2026-12-24T11:56:05.108Z"
+    },
+    {
+      "slot": "20261224T2359",
+      "day": "Thursday",
+      "time": "11:59 PM",
+      "performers": [
+        "Vishal",
+        "Akshay",
+        "Manish Jain",
+        "ARUN Singh",
+        "Akash Nath"
+      ],
+      "photos": [],
+      "reels": [
+        {
+          "name": "Vishal",
+          "url": "https://www.instagram.com/reel/DQyd4xIkwDT/"
+        },
+        {
+          "name": "Akshay",
+          "url": "https://www.instagram.com/reel/DdEPCpDuUUu/"
+        },
+        {
+          "name": "Manish Jain",
+          "url": "https://www.instagram.com/reel/DcyNI7ISZjd/"
+        },
+        {
+          "name": "Akash Nath",
+          "url": "https://www.instagram.com/reel/DGp6BW-SutE/"
+        }
+      ],
+      "publishedAt": "2026-12-24T14:14:26.615Z"
     }
   ]
 }

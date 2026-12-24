@@ -90,20 +90,38 @@ async function waitForDateView(page: Page): Promise<boolean> {
  * than record someone else's showtimes.
  *   strict = the url must positively say it is this venue (click-through path)
  */
-function assertVenue(page: Page, venueCode: string, strict: boolean) {
+async function assertVenue(
+  page: Page,
+  venueCode: string,
+  strict: boolean,
+  venueName?: string
+) {
   const found = venueCodeFromUrl(page.url());
 
-  if ((found && found !== venueCode.toUpperCase()) || (strict && !found)) {
-    throw new Error(
-      `Date/time page is for venue ${found ?? "unknown"}, not ${venueCode}: ignoring it.`
-    );
+  if (found && found !== venueCode.toUpperCase()) {
+    throw new Error(`Date/time page is for venue ${found}, not ${venueCode}: ignoring it.`);
+  }
+
+  if (strict && !found) {
+    // Some listings open a booking page whose address has no venue code at
+    // all. Then the page itself has to name our venue.
+    const text = venueName
+      ? await page
+          .evaluate(() => document.body?.innerText ?? "")
+          .catch(() => "")
+      : "";
+
+    if (!venueName || !String(text).toLowerCase().includes(venueName.toLowerCase())) {
+      throw new Error(`Date/time page is for venue unknown, not ${venueCode}: ignoring it.`);
+    }
   }
 }
 
 async function openDateTimeView(
   page: Page,
   bookingUrl: string,
-  venueCode: string
+  venueCode: string,
+  venueName?: string
 ): Promise<void> {
   // 1) straight to the date-time page
   await page.goto(dateTimeUrl(bookingUrl, venueCode), {
@@ -112,7 +130,7 @@ async function openDateTimeView(
   });
 
   if (await waitForDateView(page)) {
-    assertVenue(page, venueCode, false);
+    await assertVenue(page, venueCode, false, venueName);
     return;
   }
 
@@ -131,7 +149,7 @@ async function openDateTimeView(
     await book.click({ force: true }).catch(() => {});
 
     if (await waitForDateView(page)) {
-      assertVenue(page, venueCode, true);
+      await assertVenue(page, venueCode, true, venueName);
       return;
     }
   }
@@ -230,6 +248,8 @@ export interface CollectOptions {
   /** JSON-LD startDate; used only if the page has times but no date tabs */
   fallbackDateIso?: string;
   venueCode?: string;
+  /** text the booking page must contain when its address has no venue code */
+  venueName?: string;
 }
 
 /**
@@ -247,7 +267,8 @@ export async function collectSessions(
     await openDateTimeView(
       page,
       bookingUrl,
-      opts.venueCode ?? DEFAULT_VENUE_CODE
+      opts.venueCode ?? DEFAULT_VENUE_CODE,
+      opts.venueName
     );
 
     const out: RawSession[] = [];
