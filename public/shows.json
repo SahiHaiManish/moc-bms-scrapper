@@ -1363,7 +1363,7 @@
     "duration": "",
     "price": 299,
     "currency": "INR",
-    "performers": [],
+    "performers": ["Joteen Patro"],
     "languages": [],
     "sessionId": "ET00449759@20261226T2000",
     "date": "Sat 26 Dec",
